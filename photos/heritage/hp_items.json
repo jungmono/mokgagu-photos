@@ -1,0 +1,529 @@
+﻿{
+    "title":  "국가유산포털 목가구·함 18건",
+    "source":  "국가유산청, 국가유산포털 https://www.heritage.go.kr",
+    "collected":  "2026-12-21",
+    "license_note":  "국가유산청 공공누리(KOGL) 자료. 이용 시 출처(국가유산청, www.khs.go.kr) 표시 필수. 코드 A/F는 제1유형, D/F는 제4유형(비상업·변경금지)으로 추정. 빈 코드는 공공누리 표시 미확인.",
+    "items":  [
+                  {
+                      "no":  1,
+                      "name":  "대장경궤",
+                      "designation":  "시도민속문화유산",
+                      "holder":  "서＊＊＊",
+                      "era":  "조선후기",
+                      "quantity":  "1점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=24\u0026ccbaAsno=0000390000000\u0026ccbaCtcd=11",
+                      "photos":  [
+
+                                 ],
+                      "kogl_codes":  [
+
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)",
+                      "note":  "국가유산포털 사진이 「이미지 준비중」 자리표시 그림이라 뺌"
+                  },
+                  {
+                      "no":  2,
+                      "name":  "장안사 응진전 법대경상",
+                      "designation":  "시도민속문화유산",
+                      "holder":  "대＊＊＊",
+                      "era":  "",
+                      "quantity":  "",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=24\u0026ccbaAsno=0000110000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "02_1.jpg",
+                                         "caption":  "장안사응진전법대경상",
+                                         "kogl_code":  "A/F",
+                                         "px":  "1831x1217",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/folklore_material/2835788.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  3,
+                      "name":  "장화리쌀뒤주",
+                      "designation":  "시도민속문화유산",
+                      "holder":  "정＊＊＊",
+                      "era":  "",
+                      "quantity":  "1개",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=24\u0026ccbaAsno=0000110000000\u0026ccbaCtcd=35",
+                      "photos":  [
+                                     {
+                                         "file":  "03_1.jpg",
+                                         "caption":  "장화리쌀뒤주",
+                                         "kogl_code":  "A/F",
+                                         "px":  "677x800",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/folklore_material/1658298.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  4,
+                      "name":  "전 순정효황후 주칠 나전가구",
+                      "designation":  "국가민속문화유산",
+                      "holder":  "동아대학교",
+                      "era":  "1930년대",
+                      "quantity":  "4점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=18\u0026ccbaAsno=0002770000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "04_1.jpg",
+                                         "caption":  "주칠나전의걸이장",
+                                         "kogl_code":  "A/F",
+                                         "px":  "833x607",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/1633489.jpg"
+                                     },
+                                     {
+                                         "file":  "04_2.jpg",
+                                         "caption":  "주칠나전의걸이장",
+                                         "kogl_code":  "A/F",
+                                         "px":  "841x622",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/1633490.jpg"
+                                     },
+                                     {
+                                         "file":  "04_3.jpg",
+                                         "caption":  "주칠나전삼층장",
+                                         "kogl_code":  "A/F",
+                                         "px":  "803x615",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/1633491.jpg"
+                                     },
+                                     {
+                                         "file":  "04_4.jpg",
+                                         "caption":  "주칠나전침대",
+                                         "kogl_code":  "A/F",
+                                         "px":  "774x562",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/1633492.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  5,
+                      "name":  "나전산수무늬삼층장",
+                      "designation":  "국가민속문화유산",
+                      "holder":  "배＊＊＊",
+                      "era":  "19세기말(대한제국)",
+                      "quantity":  "1건 1점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=18\u0026ccbaAsno=0003130000000\u0026ccbaCtcd=11",
+                      "photos":  [
+                                     {
+                                         "file":  "05_1.jpg",
+                                         "caption":  "나전산수무늬삼층장(배재학당역사박물관)",
+                                         "kogl_code":  "D/F",
+                                         "px":  "1162x1720",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025101609320600.jpg"
+                                     },
+                                     {
+                                         "file":  "05_2.jpg",
+                                         "caption":  "나전산수무늬삼층장(배재학당역사박물관)",
+                                         "kogl_code":  "D/F",
+                                         "px":  "1175x1701",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025101609320602.jpg"
+                                     },
+                                     {
+                                         "file":  "05_3.jpg",
+                                         "caption":  "나전산수무늬삼층장(배재학당역사박물관)",
+                                         "kogl_code":  "D/F",
+                                         "px":  "1125x1776",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025101609292000.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  6,
+                      "name":  "온양민속박물관 소장 갑주와 갑주함",
+                      "designation":  "국가민속문화유산",
+                      "holder":  "재＊＊＊",
+                      "era":  "19세기 후기",
+                      "quantity":  "5건 5점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=18\u0026ccbaAsno=0003160000000\u0026ccbaCtcd=34",
+                      "photos":  [
+                                     {
+                                         "file":  "06_1.jpg",
+                                         "caption":  "온양민속박물관",
+                                         "kogl_code":  "D/F",
+                                         "px":  "886x1329",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025122416143800.jpg"
+                                     },
+                                     {
+                                         "file":  "06_2.jpg",
+                                         "caption":  "온양민속박물관",
+                                         "kogl_code":  "D/F",
+                                         "px":  "886x591",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025122416143802.jpg"
+                                     },
+                                     {
+                                         "file":  "06_3.jpg",
+                                         "caption":  "온양민속박물관",
+                                         "kogl_code":  "D/F",
+                                         "px":  "886x753",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025122416204700.jpg"
+                                     },
+                                     {
+                                         "file":  "06_4.jpg",
+                                         "caption":  "온양민속박물관",
+                                         "kogl_code":  "D/F",
+                                         "px":  "886x753",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/imp_folklore_material/2025122416105900.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  7,
+                      "name":  "온양민속박물관 소장 사당형감실",
+                      "designation":  "시도민속문화유산",
+                      "holder":  "구정문화재단",
+                      "era":  "",
+                      "quantity":  "1동",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=24\u0026ccbaAsno=0000290000000\u0026ccbaCtcd=34",
+                      "photos":  [
+                                     {
+                                         "file":  "07_1.jpg",
+                                         "caption":  "사당형감실 전경",
+                                         "kogl_code":  "D/F",
+                                         "px":  "4317x2932",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/folklore_material/2019052217295500.jpg"
+                                     },
+                                     {
+                                         "file":  "07_2.jpg",
+                                         "caption":  "사당형감실 세부",
+                                         "kogl_code":  "D/F",
+                                         "px":  "4400x2933",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/folklore_material/2019052217301100.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  8,
+                      "name":  "나전경함",
+                      "designation":  "보물",
+                      "holder":  "국립중앙박물관",
+                      "era":  "고려 후기(13세기)",
+                      "quantity":  "1점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=12\u0026ccbaAsno=0019750000000\u0026ccbaCtcd=11",
+                      "photos":  [
+                                     {
+                                         "file":  "08_1.jpg",
+                                         "caption":  "나전경함",
+                                         "kogl_code":  "A/F",
+                                         "px":  "761x509",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2022020713285600.jpg"
+                                     },
+                                     {
+                                         "file":  "08_2.jpg",
+                                         "caption":  "나전경함 _ 대관 불교공예",
+                                         "kogl_code":  "A/F",
+                                         "px":  "3000x2254",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2023073115493801.jpg"
+                                     },
+                                     {
+                                         "file":  "08_3.jpg",
+                                         "caption":  "나전경함 _ 대관 불교공예",
+                                         "kogl_code":  "A/F",
+                                         "px":  "3000x2254",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2023073115493802.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  9,
+                      "name":  "나전국화넝쿨무늬상자",
+                      "designation":  "보물",
+                      "holder":  "국립고궁박물관",
+                      "era":  "고려 후기",
+                      "quantity":  "1건 3점",
+                      "size":  "크기는 세로 18.5cm; 가로 33.0cm; 높이 19.4cm",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=12\u0026ccbaAsno=0022780000000\u0026ccbaCtcd=11",
+                      "photos":  [
+                                     {
+                                         "file":  "09_1.jpg",
+                                         "caption":  "나전국화넝쿨무늬상자",
+                                         "kogl_code":  "A/F",
+                                         "px":  "6992x6992",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2024122609423200.jpg"
+                                     },
+                                     {
+                                         "file":  "09_2.jpg",
+                                         "caption":  "나전국화넝쿨무늬상자",
+                                         "kogl_code":  "A/F",
+                                         "px":  "9380x6254",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2024122609441200.jpg"
+                                     },
+                                     {
+                                         "file":  "09_3.jpg",
+                                         "caption":  "나전국화넝쿨무늬상자",
+                                         "kogl_code":  "A/F",
+                                         "px":  "8360x6688",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2024122609450700.jpg"
+                                     },
+                                     {
+                                         "file":  "09_4.jpg",
+                                         "caption":  "나전국화넝쿨무늬상자",
+                                         "kogl_code":  "A/F",
+                                         "px":  "6992x5801",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2024122609420100.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  10,
+                      "name":  "나전함",
+                      "designation":  "시도유형문화유산",
+                      "holder":  "시립박물관(부산박물관)",
+                      "era":  "",
+                      "quantity":  "1",
+                      "size":  "가로 58.0㎝; 세로 29.0㎝; 높이 29.7㎝",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=21\u0026ccbaAsno=0001940000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "10_1.jpg",
+                                         "caption":  "나전함",
+                                         "kogl_code":  "D/F",
+                                         "px":  "5000x3337",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/tangible_cult_prop/2020082718165500.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  11,
+                      "name":  "나전칠국화모란넝쿨무늬상자",
+                      "designation":  "시도유형문화유산",
+                      "holder":  "국립해양박물관",
+                      "era":  "",
+                      "quantity":  "1점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=21\u0026ccbaAsno=0002090000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "11_1.jpg",
+                                         "caption":  "나전칠국화모란넝쿨무늬상자(국립해양박물관)",
+                                         "kogl_code":  "D/F",
+                                         "px":  "846x602",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/tangible_cult_prop/2020030609275100.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  12,
+                      "name":  "나전대모쌍룡문함",
+                      "designation":  "문화유산자료",
+                      "holder":  "국＊＊＊",
+                      "era":  "19세기 말",
+                      "quantity":  "1점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=31\u0026ccbaAsno=0001210000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "12_1.jpg",
+                                         "caption":  "나전대모쌍륜문함",
+                                         "kogl_code":  "A/F",
+                                         "px":  "4032x3024",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/cultural_material/2022120810350900.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  13,
+                      "name":  "운흥사 괘불탱 및 궤",
+                      "designation":  "보물",
+                      "holder":  "운흥사",
+                      "era":  "조선 영조6년(1730)",
+                      "quantity":  "일괄 (1폭,1점)",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=12\u0026ccbaAsno=0013170000000\u0026ccbaCtcd=38",
+                      "photos":  [
+                                     {
+                                         "file":  "13_1.jpg",
+                                         "caption":  "운흥사괘불탱",
+                                         "kogl_code":  "D/F",
+                                         "px":  "554x800",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/1622955.jpg"
+                                     },
+                                     {
+                                         "file":  "13_2.jpg",
+                                         "caption":  "운흥사 괘불탱",
+                                         "kogl_code":  "D/F",
+                                         "px":  "1393x2000",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2022052316074800.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  14,
+                      "name":  "유효걸 초상 및 궤",
+                      "designation":  "보물",
+                      "holder":  "천안박물관",
+                      "era":  "조선 후기",
+                      "quantity":  "초상 1폭, 궤 1점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=12\u0026ccbaAsno=0023180000000\u0026ccbaCtcd=34",
+                      "photos":  [
+                                     {
+                                         "file":  "14_1.jpg",
+                                         "caption":  "보물  유효걸 초상 및 궤",
+                                         "kogl_code":  "D/F",
+                                         "px":  "1799x1200",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2026042310225092.jpg"
+                                     },
+                                     {
+                                         "file":  "14_2.jpg",
+                                         "caption":  "보물  유효걸 초상 및 궤",
+                                         "kogl_code":  "D/F",
+                                         "px":  "1484x3000",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/treasure/2026042310225090.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  15,
+                      "name":  "백련사 비로자나삼신괘불도 및 괘불궤",
+                      "designation":  "시도유형문화유산",
+                      "holder":  "한＊＊＊",
+                      "era":  "19세기 중반",
+                      "quantity":  "1건 2점",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=21\u0026ccbaAsno=0006000000000\u0026ccbaCtcd=11",
+                      "photos":  [
+                                     {
+                                         "file":  "15_1.jpg",
+                                         "caption":  "백련사 비로자나삼신괘불도 및 괘불궤",
+                                         "kogl_code":  "D/F",
+                                         "px":  "790x1440",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/tangible_cult_prop/2026070310543400.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  16,
+                      "name":  "진주 청곡사 괘불함",
+                      "designation":  "시도유형문화유산",
+                      "holder":  "해인사성보박물관",
+                      "era":  "",
+                      "quantity":  "1點",
+                      "size":  "",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=21\u0026ccbaAsno=0002610000000\u0026ccbaCtcd=38",
+                      "photos":  [
+                                     {
+                                         "file":  "16_1.jpg",
+                                         "caption":  "진주청곡사괘불함",
+                                         "kogl_code":  "A/F",
+                                         "px":  "288x598",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/tangible_cult_prop/1642087.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "A/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  17,
+                      "name":  "어피인장함",
+                      "designation":  "시도유형문화유산",
+                      "holder":  "시립박물관(부산박물관)",
+                      "era":  "",
+                      "quantity":  "1",
+                      "size":  "가로 12.7㎝; 세로 12.7㎝; 높이 16.0㎝",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=21\u0026ccbaAsno=0001960000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "17_1.jpg",
+                                         "caption":  "어피인장함",
+                                         "kogl_code":  "D/F",
+                                         "px":  "2028x1349",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/tangible_cult_prop/2020082718242700.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  },
+                  {
+                      "no":  18,
+                      "name":  "임오명 어피인장함",
+                      "designation":  "시도유형문화유산",
+                      "holder":  "시립박물관(부산박물관)",
+                      "era":  "",
+                      "quantity":  "1",
+                      "size":  "가로 21.0㎝; 세로 21.0㎝; 높이 25.5㎝",
+                      "detail_url":  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=21\u0026ccbaAsno=0001950000000\u0026ccbaCtcd=21",
+                      "photos":  [
+                                     {
+                                         "file":  "18_1.jpg",
+                                         "caption":  "임오명 어피인장함 내부",
+                                         "kogl_code":  "D/F",
+                                         "px":  "5000x3338",
+                                         "source_url":  "http://www.khs.go.kr/unisearch/images/tangible_cult_prop/2020082718230400.jpg"
+                                     }
+                                 ],
+                      "kogl_codes":  [
+                                         "D/F"
+                                     ],
+                      "source":  "국가유산청 국가유산포털 (www.heritage.go.kr / www.khs.go.kr)"
+                  }
+              ]
+}
