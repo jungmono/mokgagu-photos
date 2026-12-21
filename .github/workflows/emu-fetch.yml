@@ -1,5 +1,5 @@
 # e뮤지엄 사진 받기 — 작업 브랜치(claude/emu-photos-*)에 push 하거나 Actions 화면에서 돌리면
-# tools/emu_fetch.py 가 받은 사진을 같은 브랜치에 커밋한다(main에는 PR로만 들어감).
+# tools/emu_fetch.py 가 한 번에 60분씩 받아 같은 브랜치에 커밋하고, 남았으면 스스로 다시 돌린다(main에는 PR로만 들어감).
 name: emu-fetch
 on:
   push:
@@ -8,18 +8,20 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency: {group: emu-fetch, cancel-in-progress: false}
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 1}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install requests pillow
-      - run: python tools/emu_fetch.py 320
+      - id: f
+        run: python tools/emu_fetch.py 60
       - name: 받은 사진 커밋
         run: |
           git config user.name "github-actions[bot]"
@@ -27,3 +29,7 @@ jobs:
           git add photos/emuseum thumbs/emu tools/emu_open_fail.json
           git commit -qm "e뮤지엄 사진 받기(자동)" || exit 0
           git push -q origin HEAD:"$GITHUB_REF_NAME"
+      - name: 남았으면 다시 돌리기
+        if: steps.f.outputs.more == 'yes'
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: gh workflow run emu-fetch.yml --ref "$GITHUB_REF_NAME"

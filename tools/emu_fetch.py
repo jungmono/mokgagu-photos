@@ -1,5 +1,5 @@
 """e뮤지엄 사진 받기(GitHub Actions용) — tools/emu_open_todo.json 의 relicId 마다 상세 쪽을 열고
-그 쪽의 /IMG/ 원본을 Referer와 같은 쿠키로 받아 photos/emuseum/<id>.jpg(긴 변 1600px)와 thumbs/emu/<id>.jpg(520×400 안)로 저장.
+그 쪽의 /IMG/ 원본을 Referer와 같은 쿠키로 받아 photos/emuseum/<id>.jpg(긴 변 1200px)와 thumbs/emu/<id>.jpg(520×400 안)로 저장.
 이미 있는 것은 건너뜀. 막히면(500) 쉬었다가 쿠키를 새로 받음. 시간 한도(분)를 넘기면 멈추고 다음 실행 때 이어 함.
 대상은 공공누리 표시가 있는 유물만(목록을 만들 때 거름). 사용: python tools/emu_fetch.py [분]"""
 import hashlib, io, json, os, re, sys, time
@@ -52,18 +52,22 @@ def fetch(s, pid):
         return 'blocked'
     seen_md5.setdefault(md5, []).append(pid)
     im = best.convert('RGB')
-    big = im.copy(); big.thumbnail((1600, 1600)); big.save(f'photos/emuseum/{pid}.jpg', quality=85)
+    big = im.copy(); big.thumbnail((1200, 1200)); big.save(f'photos/emuseum/{pid}.jpg', quality=82)
     th = im.copy(); th.thumbnail((520, 400)); th.save(f'thumbs/emu/{pid}.jpg', quality=80)
     return 'ok'
 
 
 s = sess()
-got = streak = 0
+got = streak = tried = blocked = 0
 for pid in todo:
     if time.time() > END:
         break
     if os.path.exists(f'photos/emuseum/{pid}.jpg') or fail.get(pid) in ('noimg', 'placeholder'):
         continue
+    tried += 1
+    if got == 0 and tried >= 40 and blocked >= 30:
+        print('처음 40점이 모두 막힘 — 이 컴퓨터에서는 못 받음', flush=True)
+        break
     try:
         r = fetch(s, pid)
     except Exception:  # noqa: BLE001
@@ -75,7 +79,7 @@ for pid in todo:
     else:
         fail[pid] = r
         if r in ('blocked', 'error'):
-            streak += 1
+            streak += 1; blocked += 1
             if streak >= 3:
                 print('막힘 — 60초 쉼', flush=True)
                 time.sleep(60); s = sess(); streak = 0
@@ -91,3 +95,5 @@ for md5, pids in seen_md5.items():
 json.dump(fail, open(FAIL, 'w'), ensure_ascii=False, indent=0)
 left = sum(1 for p in todo if not os.path.exists(f'photos/emuseum/{p}.jpg') and fail.get(p) not in ('noimg', 'placeholder'))
 print(f'이번에 {got}장, 남은 것 {left}, 원문에도 사진 없음 {sum(1 for v in fail.values() if v == "noimg")}', flush=True)
+with open(os.environ.get('GITHUB_OUTPUT', os.devnull), 'a') as o:
+    o.write(f'more={"yes" if left and got else "no"}\n')
