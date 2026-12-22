@@ -1,0 +1,58 @@
+# e뮤지엄 사진 받기 — 작업 브랜치(claude/emu-photos-*)에 push 하거나 Actions 화면에서 돌리면
+# 러너 4대가 목록을 나눠 60분씩 받고(fetch), 모아서 같은 브랜치에 커밋한 뒤(merge) 남았으면 스스로 다시 돌린다(main에는 PR로만 들어감).
+name: emu-fetch
+on:
+  push:
+    branches: ['claude/emu-photos-*']
+    paths: ['tools/emu_open_todo.json', 'tools/emu_fetch.py', 'tools/emu_merge.py', '.github/workflows/emu-fetch.yml', 'tools/emu_fetch_go']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: {group: emu-fetch, cancel-in-progress: false}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix: {shard: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests pillow
+      - run: python tools/emu_fetch.py 55 ${{ matrix.shard }}/4
+      - name: 받은 것만 묶기
+        run: |
+          git ls-files --others --exclude-standard photos/emuseum thumbs/emu > new.txt
+          echo out/shard${{ matrix.shard }}.json >> new.txt
+          tar -cf part.tar -T new.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'part${{ matrix.shard }}', path: part.tar, retention-days: 2}
+  merge:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4
+        with: {path: parts}
+      - run: for f in parts/*/part.tar; do tar -xf "$f"; done
+      - id: m
+        run: python tools/emu_merge.py
+      - name: 받은 사진 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add photos/emuseum thumbs/emu tools/emu_open_fail.json
+          git commit -qm "e뮤지엄 사진 받기(자동, 4대)" || exit 0
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME"
+      - name: 남았으면 다시 돌리기
+        if: steps.m.outputs.more == 'yes'
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: gh workflow run emu-fetch.yml --ref "$GITHUB_REF_NAME"
