@@ -1,0 +1,27 @@
+# 해외 공개 박물관 사진 받기 — 작업 브랜치(claude/emu-photos-*)에 tools/open_todo.json 을 올리면 받아서 같은 브랜치에 커밋(main에는 PR로만)
+name: open-fetch
+on:
+  push:
+    branches: ['claude/emu-photos-*']
+    paths: ['tools/open_todo.json', 'tools/open_fetch.py', '.github/workflows/open-fetch.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests pillow
+      - run: python tools/open_fetch.py
+      - name: 받은 사진 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add photos/open thumbs/open tools/open_fail.json
+          git commit -qm "해외 공개 박물관 사진 받기(자동)" || exit 0
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME"
