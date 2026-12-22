@@ -597,8 +597,9 @@
 {
 "key": "aic-13067",
 "urls": [
-"https://www.artic.edu/iiif/2/7428880a-8f7e-3fda-349b-769506da8478/full/1686,/0/default.jpg",
-"https://www.artic.edu/iiif/2/7428880a-8f7e-3fda-349b-769506da8478/full/843,/0/default.jpg"
+"https://www.artic.edu/iiif/2/7428880a-8f7e-3fda-349b-769506da8478/full/!800,800/0/default.jpg",
+"https://www.artic.edu/iiif/2/7428880a-8f7e-3fda-349b-769506da8478/full/400,/0/default.jpg",
+"https://lakeimg.artic.edu/iiif/2/7428880a-8f7e-3fda-349b-769506da8478/full/843,/0/default.jpg"
 ]
 }
 ]

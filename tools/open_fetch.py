@@ -7,7 +7,7 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 todo = json.load(open('tools/open_todo.json'))
 os.makedirs('photos/open', exist_ok=True); os.makedirs('thumbs/open', exist_ok=True)
-s = requests.Session(); s.headers['User-Agent'] = 'Mozilla/5.0 (mokgagu portal; open access image copy)'
+s = requests.Session(); s.headers.update({'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36', 'AIC-User-Agent': 'mokgagu-portal (non-commercial study site)', 'Accept': 'image/avif,image/webp,image/*,*/*;q=0.8'})
 fail, got = {}, 0
 for t in todo:
     k = t['key']
