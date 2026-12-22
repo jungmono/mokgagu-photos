@@ -9,7 +9,9 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 B = 'https://www.emuseum.go.kr'
 END = time.time() + 60 * float(sys.argv[1] if len(sys.argv) > 1 else 300)
+SHARD, NSH = (int(x) for x in (sys.argv[2] if len(sys.argv) > 2 else '0/1').split('/'))  # 여러 러너가 나눠 받기: 0/4 …
 todo = json.load(open('tools/emu_open_todo.json'))
+todo = [p for i, p in enumerate(todo) if i % NSH == SHARD]
 os.makedirs('photos/emuseum', exist_ok=True)
 os.makedirs('thumbs/emu', exist_ok=True)
 FAIL = 'tools/emu_open_fail.json'
@@ -84,16 +86,8 @@ for pid in todo:
                 print('막힘 — 60초 쉼', flush=True)
                 time.sleep(60); s = sess(); streak = 0
     time.sleep(1.0)
-# 같은 사진이 세 유물 이상에 나오면(기관 로고 등) 지움
-for md5, pids in seen_md5.items():
-    if len(pids) >= 3:
-        for p in pids:
-            for f in (f'photos/emuseum/{p}.jpg', f'thumbs/emu/{p}.jpg'):
-                if os.path.exists(f):
-                    os.remove(f)
-            fail[p] = 'placeholder'
-json.dump(fail, open(FAIL, 'w'), ensure_ascii=False, indent=0)
+os.makedirs('out', exist_ok=True)
+json.dump({'fail': {p: fail[p] for p in todo if p in fail}, 'md5': seen_md5, 'got': got},
+          open(f'out/shard{SHARD}.json', 'w'), ensure_ascii=False)
 left = sum(1 for p in todo if not os.path.exists(f'photos/emuseum/{p}.jpg') and fail.get(p) not in ('noimg', 'placeholder'))
-print(f'이번에 {got}장, 남은 것 {left}, 원문에도 사진 없음 {sum(1 for v in fail.values() if v == "noimg")}', flush=True)
-with open(os.environ.get('GITHUB_OUTPUT', os.devnull), 'a') as o:
-    o.write(f'more={"yes" if left and got else "no"}\n')
+print(f'[{SHARD}/{NSH}] 이번에 {got}장, 이 몫에서 남은 것 {left}', flush=True)
